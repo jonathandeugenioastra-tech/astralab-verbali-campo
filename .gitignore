@@ -1,0 +1,15 @@
+# Sicurezza AstraLab Verbali di Campo: questi file non devono MAI finire nel repository pubblico
+chiave_*.json
+*chiave*privata*
+amministratori.json
+credenziali*
+Credenziali*
+*RISERVATO*
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+*.astralab
+*.exe
+*.zip
